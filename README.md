@@ -14,17 +14,24 @@ config:
 flowchart TB
     Dev([Developer]):::outside
     subgraph Pub[work-standards]
-        Conv[Conventions: ask, confluence, personal-tooling]:::inside
-        Tasks[Tasks: ask-person, ask-the-team, ask-infra, draft-comment, respond-comments, pr-screenshots, feature-plan]:::inside
+        Skills[The work plugin's conventions and tasks]:::inside
     end
     Repo[An employer's repository]:::outside
     Company[company publisher, private]:::outside
+
     Dev -->|1 selects work in the clone's personal layer| Repo
-    Pub -->|2 skills load into the agent working in it| Repo
+    Skills -->|2 loads skills into the agent working there| Repo
     Company -->|3 adds the current employer's own setup| Repo
+
     classDef inside fill:#1F6FEB,stroke:#0B3D91,color:#FFFFFF
     classDef outside fill:#F2CC60,stroke:#9A6700,color:#1F2328
 ```
+
+| # | What moves |
+| --- | --- |
+| 1 | The developer selects `work` for the clone, so the employer's repository never carries the selection |
+| 2 | The client loads the skills the developer selected |
+| 3 | The private `company` plugin, when selected, adds what is specific to the current employer |
 
 ## Using the skills
 
@@ -39,16 +46,15 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | [`work:ask-the-team`](plugins/work/skills/tasks/ask-the-team/SKILL.md) | Task | Draft a question to the owner of an undecided requirement |
 | [`work:ask-infra`](plugins/work/skills/tasks/ask-infra/SKILL.md) | Task | Draft a request for infrastructure or access |
 | [`work:draft-comment`](plugins/work/skills/tasks/draft-comment/SKILL.md) | Task | Draft review findings on someone else's code |
-| [`work:respond-comments`](plugins/work/skills/tasks/respond-comments/SKILL.md) | Task | Draft replies to reviewers on your own pull request |
 | [`work:pr-screenshots`](plugins/work/skills/tasks/pr-screenshots/SKILL.md) | Task | Capture screenshots for a pull request that changes the interface |
 | [`work:feature-plan`](plugins/work/skills/tasks/feature-plan/SKILL.md) | Task | Keep one shared plan for a Feature with several stories |
 
-Writing a design before substantive work is `dev:design` and `dev:write-design` in [dev-standards](https://github.com/tjentic/dev-standards), not here. A design on Confluence uses both with `work:confluence`.
+Writing a design before substantive work is `dev:design` and `dev:write-design`, and replying to reviewers on your own pull request is `dev:respond-comments`. Both are in [dev-standards](https://github.com/tjentic/dev-standards), not here. A design on Confluence uses both with `work:confluence`.
 
 ## What is not here
 
 - **Anything specific to one employer**, such as its stack, tracker, deployment, teams or delivery rules, goes in the private `company` publisher. This repository is public, so it names no employer, internal address, team, project, customer or colleague.
-- **Deterministic steps** are not skills. Sending a message, putting a draft on the clipboard, creating a pull request and posting a review are TJentic's, not an agent's to remember.
+- **Deterministic steps** are not skills. Putting a draft on the clipboard, rendering a diagram into Confluence, attaching screenshots, creating a pull request, posting a review and linking a work item are TJentic's, not an agent's to remember.
 
 ## Layout
 

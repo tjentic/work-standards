@@ -20,4 +20,4 @@ Sent:    no. The filter is not built until the answer arrives.
 
 ## Check
 
-Check that the question is one only the owner can settle, that it names two options and a recommendation, and that the unclear behaviour is not built meanwhile.
+Check that the question is one only the owner can settle, that, when both options are genuinely open, it names two options and a recommendation, and that the unclear behaviour is not built meanwhile.

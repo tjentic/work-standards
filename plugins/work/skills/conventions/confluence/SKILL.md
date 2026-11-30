@@ -58,10 +58,9 @@ if len(title) > 80:
 
 ### Diagrams
 
-- Follow the organisation's diagram standard when it has one. For Mermaid, copy the shape of a Mermaid macro that already exists on a page of that site, with the diagram as its body and a fresh `date` where the sample has one. Never set a `macroId`: Confluence must create it, and a diagram under an invented id renders as an empty box. Why: only the site's own macro shape renders. Source: [TJ Agents `work:confluence`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/confluence/SKILL.md).
-- A rewrite keeps each existing macro's id, and the app caches its drawing by that id, so changed source can keep showing the old diagram. To force a redraw, write the page once without the diagram, then again with it, so Confluence creates a new id. Source: [TJ Agents `work:confluence`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/confluence/SKILL.md).
+- Follow the organisation's diagram standard when it has one. Otherwise draw the diagram as Mermaid, as the `diagram` convention of documentation-standards says, and show the mechanism the page explains. A tool of TJentic's, not the agent, builds the macro that puts the diagram on the page. Why: a diagram written into the page by hand renders as an empty box when the macro is wrong. Source: [TJ Agents `work:confluence`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/confluence/SKILL.md).
 - Confluence's dark mode lightens default text, so a fill with no `color` is unreadable. Set a text colour on every filled node. Source: [TJ Agents `work:confluence`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/confluence/SKILL.md) (dark mode).
-- A page with the subtype `live` shows its collaborative editor document, not the stored body the API reads. An API write is merged into that document, so a macro the write replaced stays beside its replacement and every diagram rewrite adds a duplicate. On a live page, write each diagram once, and change or remove an existing one in the editor, never by another API write. Source: [TJ Agents `work:confluence`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/confluence/SKILL.md) (live docs).
+- A page with the subtype `live` shows its collaborative editor document, not the stored body the API reads. An API write is merged into that document, so every rewrite of a diagram adds a duplicate beside the old one. On a live page, change or remove an existing diagram in the editor, never by another API write. Source: [TJ Agents `work:confluence`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/confluence/SKILL.md) (live docs).
 
 ### Checking the result
 
@@ -69,4 +68,4 @@ if len(title) > 80:
 
 ## Check
 
-After a write, check the version, the re-read, the rendered page, that every reference is a link and that no `macroId` was set.
+After a write, check the version, the re-read, the rendered page, and that every reference is a link.

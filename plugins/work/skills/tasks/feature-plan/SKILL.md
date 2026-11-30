@@ -9,7 +9,7 @@ A large Feature is split into stories. Each story is separate work, usually one 
 
 ## The plan
 
-Keep one plan per Feature, outside every employer repository and outside the tracker item, as `work:personal-tooling` requires. A session that holds only a story finds the plan by searching for its parent Feature's reference. The plan holds:
+Keep one plan per Feature, never in an employer repository or in a tracker item. Where the plan is stored is not decided yet. A session that holds only a story finds the plan by searching for its parent Feature's reference. The plan holds:
 
 - the Feature's reference and its canonical URL, and the design pages: the agreed design marked as the source of truth, with its version, and any walkthrough or review notes marked as explanation;
 - the seams: who emits what, who reads it and what carries it;

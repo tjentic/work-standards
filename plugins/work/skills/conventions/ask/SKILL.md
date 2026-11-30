@@ -25,11 +25,11 @@ Owns the rules every drafted message to a person follows. The task that fits the
 
 ### Sending
 
-- Draft by default. Do not send through a chat connector, create a ticket or post into a review as a side effect. Send only when the current message from the user says to send it and makes the target and the content clear. "Let X know", "tell Sam", "message for Alex", "sort that message out" and a general instruction to finish the work authorise a draft, not a send. An earlier authorisation does not carry forward. Why: a sent message cannot be taken back, and the words are the user's. Source: [TJ Agents `work:ask`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/ask/SKILL.md) (sending).
+- Draft by default. Never send a message, post a review or a reply, create a ticket or make any other write as a side effect. A write happens only when the current message from the user asks for it and makes the target and the content clear. "Let X know", "tell Sam", "message for Alex", "sort that message out" and a general instruction to finish the work authorise a draft, not a send. An earlier authorisation does not carry forward. Why: a sent message cannot be taken back, and the words are the user's. This is the one statement of the rule for every skill in this plugin. Source: [TJ Agents `work:ask`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/ask/SKILL.md) (sending).
 
 ### Which task
 
-- Use `work:ask-person` for a named person, `work:ask-the-team` for a genuine fork in a requirement, and `work:ask-infra` for a blocker in capability or infrastructure. Review findings use `work:draft-comment`, and replies on the user's own pull request use `work:respond-comments`. Source: [TJ Agents `work:ask`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/ask/SKILL.md) (routes).
+- Use `work:ask-person` for a named person, `work:ask-the-team` for a genuine fork in a requirement, and `work:ask-infra` for a blocker in capability or infrastructure. Review findings use `work:draft-comment`, and replies on the user's own pull request use `dev:respond-comments`. Source: [TJ Agents `work:ask`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/ask/SKILL.md) (routes).
 
 ```text
 "tell Sam the PR is ready" -> work:ask-person: a draft, not sent.
