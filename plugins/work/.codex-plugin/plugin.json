@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "description": "Apply the generic skills for working at any employer: drafting messages to people, replying to reviewers, designs on Confluence and feature plans.",
+  "name": "work",
+  "skills": [
+    "./skills/conventions/",
+    "./skills/tasks/"
+  ]
+}
