@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "work",
+  "description": "Apply the generic skills for working at any employer: drafting messages to people, replying to reviewers, designs on Confluence and feature plans.",
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "skills": [
+    "./skills/conventions/",
+    "./skills/tasks/"
+  ]
+}
