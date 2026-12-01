@@ -41,6 +41,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | --- | --- | --- |
 | [`work:ask`](plugins/work/skills/conventions/ask/SKILL.md) | Convention | Lookup, voice, handover and sending rules for every message to a person |
 | [`work:confluence`](plugins/work/skills/conventions/confluence/SKILL.md) | Convention | Writing a Confluence page through the connector, and checking it |
+| [`work:designs`](plugins/work/skills/conventions/designs/SKILL.md) | Convention | Work at an employer that needs a design even when it looks small, such as a database migration |
 | [`work:personal-tooling`](plugins/work/skills/conventions/personal-tooling/SKILL.md) | Convention | Keeping your own agent tooling out of an employer's repository |
 | [`work:ask-person`](plugins/work/skills/tasks/ask-person/SKILL.md) | Task | Draft a message to a named person |
 | [`work:ask-the-team`](plugins/work/skills/tasks/ask-the-team/SKILL.md) | Task | Draft a question to the owner of an undecided requirement |
@@ -49,7 +50,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | [`work:pr-screenshots`](plugins/work/skills/tasks/pr-screenshots/SKILL.md) | Task | Capture screenshots for a pull request that changes the interface |
 | [`work:feature-plan`](plugins/work/skills/tasks/feature-plan/SKILL.md) | Task | Keep one shared plan for a Feature with several stories |
 
-Writing a design before substantive work is `dev:design` and `dev:write-design`, and replying to reviewers on your own pull request is `dev:respond-comments`. Both are in [dev-standards](https://github.com/tjentic/dev-standards), not here. A design on Confluence uses both with `work:confluence`.
+Writing a design before a big plan is `dev:design` and `dev:write-design`, and replying to reviewers on your own pull request is `dev:respond-comments`. Both are in [dev-standards](https://github.com/tjentic/dev-standards), not here. A design on Confluence uses both with `work:confluence`.
 
 ## What is not here
 
