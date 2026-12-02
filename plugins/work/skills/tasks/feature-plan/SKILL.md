@@ -9,7 +9,7 @@ A large Feature is split into stories. Each story is separate work, usually one 
 
 ## The plan
 
-Keep one plan per Feature, never in an employer repository or in a tracker item. Where the plan is stored is not decided yet. A session that holds only a story finds the plan by searching for its parent Feature's reference. The plan holds:
+Keep one plan per Feature, never in an employer repository or in a tracker item. Keep it on a Confluence page under the Feature, or in the user's personal space there. Why: the employer's information stays on the employer's systems, a machine-local plan is lost with the machine, and a personal repository would hold employer data. Source: Tommy, 2026-12-02. A session that holds only a story finds the plan by searching for its parent Feature's reference. The plan holds:
 
 - the Feature's reference and its canonical URL, and the design pages: the agreed design marked as the source of truth, with its version, and any walkthrough or review notes marked as explanation;
 - the seams: who emits what, who reads it and what carries it;
