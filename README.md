@@ -41,7 +41,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | --- | --- | --- |
 | [`work:ask`](plugins/work/skills/conventions/ask/SKILL.md) | Convention | Lookup, voice, handover and sending rules for every message to a person |
 | [`work:confluence`](plugins/work/skills/conventions/confluence/SKILL.md) | Convention | Writing a Confluence page through the connector, and checking it |
-| [`work:designs`](plugins/work/skills/conventions/designs/SKILL.md) | Convention | Work at an employer that needs a design even when it looks small, such as a database migration |
+| [`work:designs`](plugins/work/skills/conventions/designs/SKILL.md) | Convention | Floors that raise a change's level at an employer, where its requirements and design live, linking the product owner's PRD, and who accepts them |
 | [`work:personal-tooling`](plugins/work/skills/conventions/personal-tooling/SKILL.md) | Convention | Keeping your own agent tooling out of an employer's repository |
 | [`work:ask-person`](plugins/work/skills/tasks/ask-person/SKILL.md) | Task | Draft a message to a named person |
 | [`work:ask-the-team`](plugins/work/skills/tasks/ask-the-team/SKILL.md) | Task | Draft a question to the owner of an undecided requirement |
@@ -50,7 +50,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | [`work:pr-screenshots`](plugins/work/skills/tasks/pr-screenshots/SKILL.md) | Task | Capture screenshots for a pull request that changes the interface |
 | [`work:feature-plan`](plugins/work/skills/tasks/feature-plan/SKILL.md) | Task | Keep one shared plan for a Feature with several stories |
 
-Writing a design before a big plan is `dev:design` and `dev:write-design`, and replying to reviewers on your own pull request is `dev:respond-comments`. Both are in [dev-standards](https://github.com/tjentic/dev-standards), not here. A design on Confluence uses both with `work:confluence`.
+Requirements and design before code are the `design` plugin's, from [design-standards](https://github.com/tjentic/design-standards); `work:designs` adds only what changes at an employer, and a page on Confluence also follows `work:confluence`. Replying to reviewers on your own pull request is `dev:respond-comments`, in [dev-standards](https://github.com/tjentic/dev-standards).
 
 ## What is not here
 
@@ -61,7 +61,7 @@ Writing a design before a big plan is `dev:design` and `dev:write-design`, and r
 
 This repository follows the [publisher layout](https://github.com/tjentic/plugin-template#how-a-publisher-is-laid-out). The `work` plugin lives at `plugins/work/`, with conventions in `skills/conventions/` and tasks in `skills/tasks/`. Both plugin manifests list both folders. CI runs the plugin-template check on every change.
 
-The plugin is not in the [tjentic marketplace](https://github.com/tjentic/marketplace) yet. Once it is listed, select `work@tjentic` in each employer clone's personal layer, so the employer's repository never carries it.
+Select `work@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in each employer clone's personal layer, such as TJentic's Git-excluded `.git/tjentic/`, so the employer's repository never carries it.
 
 ## Contributing
 

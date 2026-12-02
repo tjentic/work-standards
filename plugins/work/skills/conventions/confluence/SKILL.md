@@ -5,7 +5,7 @@ description: Use when creating, editing or fixing a Confluence page, including a
 
 # Writing a Confluence page
 
-Owns how a page is written to Confluence through the connector and how the result is checked. What a design page contains is `dev:design`, and the page's layout and diagrams follow the `page-layout` and `diagram` conventions of documentation-standards when the project selects them.
+Owns how a page is written to Confluence through the connector and how the result is checked. What a design page contains is `design:approach`, and the page's layout and diagrams follow the `page-layout` and `diagram` conventions of documentation-standards when the project selects them.
 
 ## Agreed
 
