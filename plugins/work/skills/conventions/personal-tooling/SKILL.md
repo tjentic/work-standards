@@ -7,10 +7,8 @@ description: Use when setting up or using agent tooling, instructions, plugin se
 
 Owns where the user's own agent tooling lives when they work in a repository an employer owns.
 
-## Agreed
-
-- Personal agent tooling in an employer's repository gets no commit, no branch, no pull request and no tracker item. This covers the user's own agent instructions, plugin selections and notes. Keep them in the clone's personal layer, which Git never commits, and exclude any other clone-specific file from Git. Why: the employer's repository is the employer's, and the personal layer keeps the employer from ever seeing the user's tooling. Source: [TJ Agents `company:work-context`](https://github.com/tj-agents/company/blob/db2ceba8edfd88aeb3210fea50bed8a1685caa79/plugins/company/skills/work-context/SKILL.md) (personal agent wiring never touches work surfaces); [TJentic plan, design before code](https://github.com/tjentic/tjentic/blob/c2f9be2068cc75fd391bb37cea39e891c21beec3/plans/migration/PLAN.md#design-before-code-in-every-project) (Tommy, 2026-11-30).
-- Do not add local instruction files or imports of the user's own knowledge documents to an employer's clone. Why: a stray file shows up in the employer's review and history. Source: [TJ Agents `company:work-context`](https://github.com/tj-agents/company/blob/db2ceba8edfd88aeb3210fea50bed8a1685caa79/plugins/company/skills/work-context/SKILL.md).
+- Keep the user's agent instructions, plugin selections, plans and notes in the clone's personal layer, which Git never commits, and exclude any other clone-specific file from Git. They get no commit, branch, pull request or tracker item.
+- Add no local instruction file or import of the user's own knowledge documents to the clone.
 
 ```text
 Select the work plugin for an employer's repository: in the clone's personal layer, not in the repository's committed settings.
