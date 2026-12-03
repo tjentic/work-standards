@@ -65,4 +65,4 @@ Select `work@tjentic` from the [tjentic marketplace](https://github.com/tjentic/
 
 ## Contributing
 
-Follow the [placement rule](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/placement/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and its source.
+Follow the [plugin scope rule](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and its source.
