@@ -5,22 +5,14 @@ description: Use to draft review findings on someone else's code, review comment
 
 # Draft a review comment
 
-Draft comments on someone else's code for the user to paste. Replies on the user's own pull request use `dev:respond-comments`.
+Draft comments on someone else's code for the user to paste.
 
-1. **Verify the finding.** Read the code, its callers, the data shape and the repository's conventions before asserting a defect. For a claim that something is absent, list the places you searched. Check the proposed fix against the pull request's purpose and observable behaviour. Keep confirmed facts apart from inference, and report only measurements, counts and sources you actually have.
-2. **Write the point and one option.** Use plain prose in one paragraph. State the concrete problem and one option, then stop. Name a user-visible field, action or screen when that explains the defect better than a class name. Put backticks around identifiers, types, files and flags. Add one fact and its consequence only if the finding cannot be understood without it.
-3. **Match the register.** A definite defect gets a statement, and a genuine choice may get a question. Keep the user's short register and any wording they supplied. Use plain punctuation and plain wording. Add a short code snippet when the option is a specific implementation or the snippet says it in fewer words; a subjective point needs none.
-4. **One comment per finding.** Group repeated instances of the same mistake in one. Anchor it to the line that makes the point understandable, and link design evidence that exists. A review body is a verdict and one steer.
-5. **Hand over in pairs.** Give each finding a `COMMENT:` then an `EXPLANATION:`. The pasteable draft goes under `COMMENT:`; its evidence goes under `EXPLANATION:`, outside the pasteable text. Keep the explanation short: the reviewed code verbatim in a fenced block under a clickable path and line (the base code for a removal), then any replacement the comment does not already carry. Put the consequential findings first, and say plainly if nothing blocks.
-6. **Leave the review to the user.** Writes follow the sending rule in `work:ask`, so submitting, approving, requesting changes and resolving a thread stay with the user. Before changing a pending review that already exists, read its live text and keep the user's edits. Creating the pending review is TJentic's tool.
-
-```text
-Input:    two findings; the first removes src/Orders/OrderService.cs:42.
-Handover: COMMENT: then EXPLANATION: for finding 1, then the same for finding 2.
-Evidence: the base version of src/Orders/OrderService.cs:42 for finding 1.
-Posting:  not authorised, so drafts only.
-```
+1. **Verify the finding.** Before asserting a defect, read the code, its callers, the data shape and the repository's conventions. For a claimed absence, list where you searched. Check the fix against the pull request's purpose and observable behaviour. Keep facts apart from inference, and cite only measurements, counts and sources you have.
+2. **Write the point and one option** in one plain paragraph, then stop. Name the user-visible field, action or screen when it explains the defect better than a class name. Add one fact and its consequence only when the finding needs it. State a definite defect; a genuine choice may be a question. Keep the user's short register and wording, with plain punctuation. Put backticks around identifiers, types, files and flags. Add a short snippet when the option is a specific implementation or the snippet is shorter than prose; a subjective point gets none.
+3. **Write one comment per finding,** grouping repeats of a mistake, anchored to the line that makes it understandable and linking existing design evidence. A review body is a verdict and one steer.
+4. **Hand over in pairs:** `COMMENT:`, the pasteable draft, then a short `EXPLANATION:` outside it: the reviewed code verbatim in a fenced block under a clickable path and line (the base code for a removal), then any replacement the comment lacks. Put consequential findings first, and say plainly if nothing blocks.
+5. **Leave the review to the user.** Submitting, approving, requesting changes and resolving threads follow the sending rule in `work:ask`. Before changing an existing pending review, read its live text and keep the user's edits. TJentic's tool creates the pending review.
 
 ## Check
 
-Check that each finding was verified against the code, has one option, comes as a `COMMENT:` and `EXPLANATION:` pair, and that nothing was posted.
+Check that each finding was verified against the code, has one option, comes as a `COMMENT:` and `EXPLANATION:` pair, and was not posted.
