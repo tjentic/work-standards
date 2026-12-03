@@ -5,7 +5,7 @@ description: Use when a pull request changes the user interface, to capture real
 
 # Screenshots on a UI pull request
 
-Capture the screenshots `dev:pull-requests` asks for on a user interface change; TJentic's tool attaches them.
+Capture the screenshots `dev:pull-requests` asks for on a user interface change; the harness's tool attaches them.
 
 1. **Capture the real thing.** Log in with real credentials to a running instance, with the project's run skill when it has one, and capture each changed route and state: populated when data exists, otherwise empty and labelled so.
 2. **Fix setup gaps** a fresh checkout has and CI and long-lived environments don't: environment-scoped configuration such as redirect addresses or allowed origins, machine-level secrets outside the checkout, and local resources that collide between checkouts, such as a database volume, fixed port or lock file. Record a repeatable gap as debt.
