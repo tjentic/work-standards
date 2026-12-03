@@ -11,8 +11,8 @@ Draft comments on someone else's code for the user to paste.
 2. **Write the point and one option** in one plain paragraph, then stop. Name the user-visible field, action or screen when it explains the defect better than a class name. Add one fact and its consequence only when the finding needs it. State a definite defect; a genuine choice may be a question. Keep the user's short register and wording, with plain punctuation. Put backticks around identifiers, types, files and flags. Add a short snippet when the option is a specific implementation or the snippet is shorter than prose; a subjective point gets none.
 3. **Write one comment per finding,** grouping repeats of a mistake, anchored to the line that makes it understandable and linking existing design evidence. A review body is a verdict and one steer.
 4. **Hand over in pairs:** `COMMENT:`, the pasteable draft, then a short `EXPLANATION:` outside it: the reviewed code verbatim in a fenced block under a clickable path and line (the base code for a removal), then any replacement the comment lacks. Put consequential findings first, and say plainly if nothing blocks.
-5. **Leave the review to the user.** Submitting, approving, requesting changes and resolving threads are the user's, never yours. Before changing an existing pending review, read its live text and keep the user's edits. The harness's tool creates the pending review.
+5. **Leave the review to the user.** Submitting, approving, requesting changes and resolving threads are the user's. Before changing an existing pending review, read its live text and keep the user's edits. The harness's tool creates the pending review.
 
 ## Check
 
-Check that each finding was verified against the code, has one option, comes as a `COMMENT:` and `EXPLANATION:` pair, and was not posted.
+Check that each finding was verified against the code, has one option, comes as a `COMMENT:` and `EXPLANATION:` pair, and nothing was posted, submitted, approved or resolved.
