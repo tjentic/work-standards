@@ -10,12 +10,12 @@ Owns the rules every drafted message to a person follows. The task that fits the
 ## Before drafting
 
 - Look up the named person with the available chat connector and read the recent conversation, so the draft does not repeat a settled question. If more than one person or employer is plausible, ask only for the detail that tells them apart.
-- Use the chat tool, teams and roles that the repository's instructions, or the `company` plugin when selected, record for this employer. If that information or the connector is unavailable, say so in a line and draft from the conversation and repository evidence you have. Report only lookups, messages, roles and access checks that happened.
+- Use the chat tool, teams and roles that the repository's instructions, or the `company` plugin when selected, record for this employer. If that information or the connector is unavailable, say so in a line and draft from the conversation and repository evidence you have. Report the lookups, messages, roles and access checks that happened.
 
 ## Voice
 
-- Put the question or update first, then only what the reader needs to act on it, with no sign-off. Use plain words and short paragraphs separated by blank lines. Keep wording the user supplies and change only what is wrong.
-- Quote the exact line when the point turns on what something says. Link each page, pull request or ticket inline where it is named, one link per item, never `here`. Put backticks only around identifiers that exist.
+- Put the question or update first, then only what the reader needs to act on it, ending at the last useful sentence. Use plain words and short paragraphs separated by blank lines. Keep wording the user supplies and change only what is wrong.
+- Quote the exact line when the point turns on what something says. Link each page, pull request or ticket inline where it is named, one link per item, with the item as the link text. Put backticks around identifiers that exist.
 
 ## Handover
 

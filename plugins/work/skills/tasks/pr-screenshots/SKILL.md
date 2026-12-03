@@ -14,7 +14,7 @@ Capture the visual evidence a reviewer needs for a pull request that changes the
 ```text
 Pull request 214 changes /orders (list and empty state).
 Capture: orders-list.png after logging in with data; orders-empty.png with an empty account, labelled empty.
-Setup gap: the local run lacks the login redirect address. Add it to the local configuration; do not fake the shot.
+Setup gap: the local run lacks the login redirect address. Add it to the local configuration and capture the shot from the running app.
 ```
 
 ## Check

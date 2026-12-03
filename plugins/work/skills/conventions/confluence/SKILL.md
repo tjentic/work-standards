@@ -9,7 +9,7 @@ Owns how a page is written to Confluence through the connector and how the resul
 
 ## Where and in what format
 
-- Write straight into a page the user owns or was assigned, with no local draft and no question about publishing. Ask first only for someone else's page that nobody assigned.
+- Write straight into a page the user owns or was assigned, and publish it as you go. Ask first only for someone else's page that nobody assigned.
 - Changing a page's type (a live doc to a page), location, access or watchers needs an explicit request.
 - Read the content format guide the connector offers for the tool you will call, then read and write with `contentFormat: html`.
 
@@ -34,7 +34,7 @@ Use Confluence's own pieces for the page layout.
 ## Code on a page
 
 - Open each snippet with one comment saying what it does and its file, marked `TODAY:` for existing code or `SKETCH:` for code nobody has written. Put a status lozenge on the line above each block saying whose it is and whether it exists.
-- Use a plain code block: a panel around it shows no colour, and `diff` drops the syntax colours.
+- Put the code block directly on the page and use the language's own syntax colouring: a panel around it shows no colour, and `diff` drops the syntax colours.
 
 ```python
 # TODAY: rejects an empty title (orders/validation.py)
@@ -49,7 +49,7 @@ if len(title) > 80:
 ## Links
 
 - Make every reference a link. "See X", "risk 2" or "Q3" links to that section with `<a href="#Heading-text">`, the heading's exact text with spaces as hyphens. A work item, pull request, ticket or page links to its URL, opened once to confirm it resolves.
-- On a live doc, section links do not jump, because its headings have no ids. Leave its type, location and settings as they are.
+- On a live doc, section links do not jump, because its headings have no ids. Keep its type, location and settings as they are.
 
 ```html
 <h2>Open risks</h2>

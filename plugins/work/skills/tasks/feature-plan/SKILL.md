@@ -22,7 +22,7 @@ The tracker owns item state. The plan records the state as last read, corrected 
 
 ## Procedure
 
-1. **Start every session.** Read the plan in full, the agreed design page it links (at least the sections the increment touches), then any walkthrough, which explains the design and does not replace it. Reconcile the Feature's child stories and the story's state with the tracker.
+1. **Start every session.** Read the plan in full, the agreed design page it links (at least the sections the increment touches), then any walkthrough, which explains the design and defers to it. Reconcile the Feature's child stories and the story's state with the tracker.
 2. **Do one increment.** Do the next story's pull request or requests. A cross-repository gate orders deploys, not branches: wait for it, or note it in the pull request. A new story stays in the plan until it is refined, and gets a tracker item only when the user approves.
 3. **Close the increment.** Update the plan in place: story state, pull request links, gates met, decisions resolved, findings that change a later story or seam, and `## Next Steps`. Then hand off the next increment, with every pointer naming the plan, the agreed design page and the next story.
 
