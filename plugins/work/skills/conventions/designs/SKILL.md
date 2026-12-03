@@ -17,7 +17,7 @@ Owns what changes at an employer: the floors that raise a change's level, where 
 
 ## Requirements and approvers
 
-- When the product owner has a PRD, it stands in for the product requirements: link it at the version you read. Our requirements page adds only what it leaves out: constraints, engineering non-goals and observable "done when" checks, and is not called a PRD.
+- When the product owner has a PRD, it stands in for the product requirements: link it at the version you read. Our requirements page adds only what it leaves out: constraints, engineering non-goals and observable "done when" checks, and is named as requirements.
 - The product owner accepts the product requirements through their PRD. At a full level, the colleague who owns the area talks the design through with the user; draft that request with `work:ask-person`. The user then accepts each page, through TJentic where it runs. The team's own review board or approvers take precedence.
 - Use the team's template when it has one; otherwise follow `design:approach` for contents and length. Review independently as `design:write` says, plus any human review the team's process requires.
 
