@@ -36,7 +36,7 @@ Make every reference a link. Link a section ("see X", "risk 2") with `<a href="#
 
 ## Diagrams
 
-- Follow the organisation's diagram standard, or else draw Mermaid as the `diagram` convention says, showing the mechanism the page explains. Where the harness provides a tool that builds the macro putting it on the page, use it; otherwise give the user the diagram source to add, say which section it belongs in and say the page does not yet show it.
+- Follow the organisation's diagram standard, or else draw Mermaid as the `diagram` convention says, showing the mechanism the page explains. Where the harness provides a tool that builds the macro putting it on the page, use it; otherwise give the user the diagram source to add or to replace an existing diagram with, say which section and diagram it belongs to and say the page does not yet show it.
 - Set a text colour on every filled node.
 - On a `live` page, change or remove an existing diagram in the editor; an API write adds a duplicate.
 
