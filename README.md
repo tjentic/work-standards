@@ -43,6 +43,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | [`work:confluence`](plugins/work/skills/conventions/confluence/SKILL.md) | Convention | Writing a Confluence page through the connector, and checking it |
 | [`work:designs`](plugins/work/skills/conventions/designs/SKILL.md) | Convention | Floors that raise a change's level at an employer, where its requirements and design live, linking the product owner's PRD, and who accepts them |
 | [`work:personal-tooling`](plugins/work/skills/conventions/personal-tooling/SKILL.md) | Convention | Keeping your own agent tooling out of an employer's repository |
+| [`work:visibility`](plugins/work/skills/conventions/visibility/SKILL.md) | Convention | Planning before long work, a draft pull request on day one, daily status, two pieces of work at a time and an end-of-day sweep |
 | [`work:ask-person`](plugins/work/skills/tasks/ask-person/SKILL.md) | Task | Draft a message to a named person |
 | [`work:ask-the-team`](plugins/work/skills/tasks/ask-the-team/SKILL.md) | Task | Draft a question to the owner of an undecided requirement |
 | [`work:ask-infra`](plugins/work/skills/tasks/ask-infra/SKILL.md) | Task | Draft a request for infrastructure or access |
