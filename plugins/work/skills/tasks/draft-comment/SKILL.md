@@ -1,6 +1,6 @@
 ---
 name: draft-comment
-description: Use to draft review findings on someone else's code, review comments or pull request feedback that the user will paste under their own name, including every finding from a code review.
+description: Use when drafting review findings or pull request feedback on someone else's code for the user to paste under their own name, including every finding from a code review.
 ---
 
 # Draft a review comment

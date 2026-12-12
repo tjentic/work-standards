@@ -1,6 +1,6 @@
 ---
 name: confluence
-description: Use when creating, editing or fixing a Confluence page, including a design page and any diagram on it, through the Atlassian connector.
+description: Use when creating, editing or fixing a Confluence page, including a design page or a diagram on it, through the Atlassian connector.
 ---
 
 # Writing a Confluence page

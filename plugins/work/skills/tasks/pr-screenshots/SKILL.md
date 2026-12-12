@@ -1,6 +1,6 @@
 ---
 name: pr-screenshots
-description: Use when a pull request changes the user interface, to capture real screenshots of the running app, clear fresh-checkout setup gaps without touching shared state.
+description: Use when opening or updating a pull request that changes the user interface, to capture real screenshots of the running app.
 ---
 
 # Screenshots on a UI pull request
