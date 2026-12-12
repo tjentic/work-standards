@@ -1,6 +1,6 @@
 ---
 name: ask-infra
-description: Use to draft a request for infrastructure or access when a deployment, pipeline or environment is blocked by something we do not hold, such as "ask infra", "ask DevOps" or a message requesting a grant.
+description: Use when drafting a request for infrastructure or access because a deployment, pipeline or environment is blocked by something you don't hold, such as "ask infra" or "ask DevOps".
 ---
 
 # Ask for infrastructure or access

@@ -1,6 +1,6 @@
 ---
 name: ask-the-team
-description: Use to draft a question to the team that owns a genuinely undecided requirement, behaviour, wording, scope or design, before the unclear part is built.
+description: Use when drafting a question to the team that owns an undecided requirement, behaviour, wording, scope or design, before building the unclear part.
 ---
 
 # Ask the team

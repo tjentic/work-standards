@@ -1,6 +1,6 @@
 ---
 name: ask-person
-description: Use to draft a short chat message or DM to a named person, such as "tell Sam", "let X know", "message for Alex" or wording for a colleague, including inside an investigation or another answer.
+description: Use when drafting a short chat message or DM to a named person, such as "tell Sam", "let X know" or wording for a colleague, including inside another answer.
 ---
 
 # Ask a person

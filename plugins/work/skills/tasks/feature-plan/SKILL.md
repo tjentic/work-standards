@@ -1,6 +1,6 @@
 ---
 name: feature-plan
-description: Use when starting, continuing or handing off a story that belongs to a Feature with several stories, to keep one shared plan that carries the agreed design and the order things go live.
+description: Use when starting, continuing or handing off a story in a Feature with several stories, to keep one shared plan with the agreed design and the order things go live.
 ---
 
 # Feature plan

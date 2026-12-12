@@ -1,6 +1,6 @@
 ---
 name: ask
-description: Use before drafting any message to a person about work, including a short "let X know" or "tell Sam" inside another answer, to follow the shared rules for lookup, voice and sending.
+description: Use when drafting any message to a person about work, including a short "let X know" or "tell Sam" inside another answer.
 ---
 
 # Messages to people

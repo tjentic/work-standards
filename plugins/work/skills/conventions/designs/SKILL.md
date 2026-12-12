@@ -1,6 +1,6 @@
 ---
 name: designs
-description: Use when choosing the level of a change at an employer, or writing, placing or getting acceptance for its requirements and design, especially a database migration.
+description: Use when choosing a change's design level at an employer, or writing, placing or getting acceptance for its requirements and design, especially a database migration.
 ---
 
 # Designs at work
