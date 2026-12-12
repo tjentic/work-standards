@@ -1,6 +1,6 @@
 ---
 name: personal-tooling
-description: Use when adding or using agent tooling, instruction files, plugin selections or notes in an employer's repository, to keep them out of its commits, branches, pull requests and tracker.
+description: Use when setting up, changing or using agent tooling, instructions, plugin selections or notes in an employer's repository, to keep them out of its commits, branches, pull requests and tracker.
 ---
 
 # Personal tooling in an employer's repository
