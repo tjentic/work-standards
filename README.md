@@ -13,7 +13,7 @@ config:
 ---
 flowchart TB
     Dev([Developer]):::outside
-    subgraph Pub[work-standards]
+    subgraph Pub[tommystandards/work]
         Skills[The work plugin's conventions and tasks]:::inside
     end
     Repo[An employer's repository]:::outside
@@ -50,7 +50,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | [`work:pr-screenshots`](plugins/work/skills/tasks/pr-screenshots/SKILL.md) | Task | Capture screenshots for a pull request that changes the interface |
 | [`work:feature-plan`](plugins/work/skills/tasks/feature-plan/SKILL.md) | Task | Keep one shared plan for a Feature with several stories |
 
-Requirements and design before code are the `design` plugin's, from [design-standards](https://github.com/tommystandards/design-standards); `work:designs` adds only what changes at an employer, and a page on Confluence also follows `work:confluence`. Replying to reviewers on your own pull request is `dev:respond-comments`, in [dev-standards](https://github.com/tommystandards/dev-standards).
+Requirements and design before code are the `design` plugin's, from [tommystandards/design](https://github.com/tommystandards/design); `work:designs` adds only what changes at an employer, and a page on Confluence also follows `work:confluence`. Replying to reviewers on your own pull request is `dev:respond-comments`, in [tommystandards/dev](https://github.com/tommystandards/dev).
 
 ## What is not here
 
@@ -61,7 +61,7 @@ Requirements and design before code are the `design` plugin's, from [design-stan
 
 This repository follows the [publisher layout](https://github.com/tommystandards/plugin-template#how-a-publisher-is-laid-out). The `work` plugin lives at `plugins/work/`, with conventions in `skills/conventions/` and tasks in `skills/tasks/`. Both plugin manifests list both folders. CI runs the plugin-template check on every change.
 
-Select `work@tjentic` from the [tjentic marketplace](https://github.com/tommystandards/marketplace) in each employer clone's personal layer, such as TJentic's Git-excluded `.git/tjentic/`, so the employer's repository never carries it.
+Select `work@tommystandards` from the [tommystandards marketplace](https://github.com/tommystandards/marketplace) in each employer clone's personal layer, such as TJentic's Git-excluded `.git/tjentic/`, so the employer's repository never carries it.
 
 ## Contributing
 

@@ -11,7 +11,7 @@ Write each convention in full in the skill that applies it, `plugins/work/skills
 CI runs the plugin-template check. To run it locally, check out [plugin-template](https://github.com/tommystandards/plugin-template) at the commit pinned in `.github/workflows/skills.yml` and run:
 
 ```sh
-uv run --locked python plugins/template/skills/tasks/new-skill/scripts/check_skills.py /path/to/work-standards --select documentation --select template
+uv run --locked python plugins/template/skills/tasks/new-skill/scripts/check_skills.py /path/to/work --select documentation --select template
 ```
 
 ## Merging
