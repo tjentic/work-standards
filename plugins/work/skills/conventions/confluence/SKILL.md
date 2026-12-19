@@ -5,7 +5,7 @@ description: Use when creating, editing or fixing a Confluence page, including a
 
 # Writing a Confluence page
 
-Owns how a page is written to Confluence through the connector and checked. A design page's contents are `design:approach`; its layout and diagrams follow documentation-standards' `page-layout` and `diagram` conventions when selected.
+Owns how a page is written to Confluence through the connector and checked. A design page's contents are `design:approach`; its layout and diagrams follow tommystandards/documentation' `page-layout` and `diagram` conventions when selected.
 
 - Write straight into a page the user owns or was assigned, publishing as you go; ask first for anyone else's. Change a page's type (a live doc to a page), location, access or watchers only on an explicit request.
 - Read the connector's content format guide for the tool you call, then read and write with `contentFormat: html`.
